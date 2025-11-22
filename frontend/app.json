@@ -1,0 +1,20 @@
+{
+"expo": {
+"name": "ABC Aquático",
+"slug": "abc-aquatico",
+"version": "1.0.0",
+"orientation": "portrait",
+"icon": "./assets/logo.png",
+"splash": {
+"image": "./assets/logo.png",
+"resizeMode": "contain",
+"backgroundColor": "#ffffff"
+},
+"android": {
+"package": "abcaquaico.com"
+},
+"ios": {
+"bundleIdentifier": "abcaquatico.com"
+}
+}
+}
